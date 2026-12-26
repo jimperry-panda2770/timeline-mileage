@@ -1,0 +1,7 @@
+:root{color-scheme:light dark;--page:light-dark(#eef5f1,#0f1a16);--ink:light-dark(#13231d,#eaf4ef);--soft:light-dark(#48605a,#b3c8c0);--go:light-dark(#0b5d45,#6fdcb3);--on:light-dark(#fff,#04231a);--hill:light-dark(#cfe5d8,#1d3a2f);--road:light-dark(#46534e,#33433d)}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:1.0625rem/1.5 Roboto,"Segoe UI",system-ui,sans-serif}
+main{max-width:34rem;margin:0 auto;padding:max(1rem,env(safe-area-inset-top)) 1.25rem 2rem}svg{display:block;width:100%;border-radius:16px;overflow:hidden}
+h1{margin:1rem 0 .3rem;font-size:2rem;line-height:1.1}h2{margin:1.5rem 0 .3rem;font-size:1.2rem}p{margin:0 0 1rem}ol{margin:0;padding-left:1.4rem}li{margin-bottom:.5rem}
+.btn{display:block;padding:.95rem 1rem;border-radius:12px;background:var(--go);color:var(--on);font-weight:700;text-align:center;text-decoration:none}.btn:focus-visible{outline:3px solid light-dark(#0a4fd6,#9cc7ff);outline-offset:3px}
+.hill{fill:var(--hill)}.road{fill:var(--road)}.dash{stroke:#ffd166;stroke-width:3;stroke-dasharray:16 14}.house{fill:var(--go)}.wall{fill:light-dark(#fff,#d5ebe1)}.car{fill:#d9562b;animation:go 4s ease-out both}.glass{fill:#d8f0fa}.car circle{fill:#1b2421;stroke:#cfd8d4;stroke-width:3}
+@keyframes go{from{transform:translateX(-110px)}to{transform:translateX(112px)}}@media(prefers-reduced-motion:reduce){.car{animation:none;transform:translateX(112px)}}
